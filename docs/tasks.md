@@ -16,11 +16,11 @@ Tasks are ordered to honour state-machine and architectural dependencies.
 
 ### INFRA tasks
 
-- [ ] **INFRA-01** — Add test dependencies (MockBukkit, Konsist) to build.gradle.kts
+- [x] **INFRA-01** — Add test dependencies (MockBukkit, Konsist) to build.gradle.kts
   References: tech-stack.md §2
   Tag: INFRA
   Description: Add JUnit 5, MockBukkit, and Konsist test dependencies to `build.gradle.kts`. Ensure `./gradlew test` runs.
-  Evidence: ` `
+  Evidence: `enthusia-market/build.gradle.kts:120 (MockBukkit 4.107.0), enthusia-market/build.gradle.kts:125 (Konsist 0.17.3), pieccloak/build.gradle.kts:19 (JUnit Jupiter 5.10.2)`
 
 ### TDD tasks
 
