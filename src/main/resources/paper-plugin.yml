@@ -1,0 +1,6 @@
+name: StasisLimiter
+version: "${version}"
+main: com.example.stasislimiter.StasisLimiterPlugin
+api-version: "1.21"
+description: Limits ender pearl stasis chamber teleport distance to 500 blocks
+author: BadgersMC
